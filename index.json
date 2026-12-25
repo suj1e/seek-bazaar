@@ -763,6 +763,89 @@
           }
         }
       ]
+    },
+    {
+      "name": "lizi-clean",
+      "title": "lizi-clean",
+      "description": "DSH Desktop 会话三点菜单 · 删除单条会话，删除前确认",
+      "author": "LigeLoveRosita",
+      "homepage": "https://github.com/LigeLoveRosita/lizi-clean",
+      "repository": {
+        "url": "https://github.com/LigeLoveRosita/lizi-clean"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "session"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.2.2",
+          "publishTimestamp": 1798187175,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.3.0"
+          }
+        },
+        {
+          "version": "1.2.1",
+          "publishTimestamp": 1798183535,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.3.0"
+          }
+        },
+        {
+          "version": "1.2.0",
+          "publishTimestamp": 1798182435,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.3.0"
+          }
+        },
+        {
+          "version": "1.1.2",
+          "publishTimestamp": 1798180669,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.3.0"
+          }
+        },
+        {
+          "version": "1.1.1",
+          "publishTimestamp": 1798179833,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.3.0"
+          }
+        },
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1798177925,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798177438,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
     }
   ]
 }
