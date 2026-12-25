@@ -7,3 +7,4 @@
 dsh-anvil
 https://github.com/MokoKing666/dsh-davinci-qing
 dsh-dot-life
+lizi-clean
