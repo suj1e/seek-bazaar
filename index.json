@@ -782,6 +782,36 @@
       },
       "versions": [
         {
+          "version": "1.2.6",
+          "publishTimestamp": 1798203692,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.3.0 || >=0.3.0-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "1.2.5",
+          "publishTimestamp": 1798202857,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.3.0 || >=0.3.0-rc.1 <0.3.0"
+          }
+        },
+        {
+          "version": "1.2.4",
+          "publishTimestamp": 1798201845,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.3.0"
+          }
+        },
+        {
           "version": "1.2.2",
           "publishTimestamp": 1798187175,
           "source": {
