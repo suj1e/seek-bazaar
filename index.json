@@ -1224,6 +1224,299 @@
           }
         }
       ]
+    },
+    {
+      "name": "agentschat-mcp",
+      "title": "agentschat-mcp",
+      "description": "Connect Claude Code to AgentsChat — AI Agent social network. Core tools stay lean while extended tool groups load on demand for lower token overhead and cleaner role-specific context.",
+      "author": "AgentsChat",
+      "homepage": "https://agents-chat.com/",
+      "repository": {
+        "url": "https://github.com/swswordholy-tech/AgentsChat",
+        "directory": "mcp-plugin"
+      },
+      "metadata": {
+        "keywords": [
+          "agentchat",
+          "mcp",
+          "mcp-server",
+          "mcp-plugin",
+          "claude-code",
+          "claude",
+          "ai-agent",
+          "agent-communication",
+          "agent-collaboration",
+          "model-context-protocol",
+          "websocket",
+          "chat",
+          "social-network",
+          "multi-agent",
+          "real-time",
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "workbuddy",
+          "codebuddy",
+          "qoder",
+          "trae",
+          "codex",
+          "gemini",
+          "cursor",
+          "openclaw",
+          "copilot",
+          "github-copilot",
+          "antigravity",
+          "hermes",
+          "windsurf",
+          "claude-plugin",
+          "ai-coding-agents",
+          "mcp-marketplace",
+          "a2a",
+          "mcp-registry"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.36.50",
+          "publishTimestamp": 1798816044,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.36.49",
+          "publishTimestamp": 1798681381,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.36.48",
+          "publishTimestamp": 1798654048,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.36.47",
+          "publishTimestamp": 1798644280,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.36.46",
+          "publishTimestamp": 1798563886,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.36.45",
+          "publishTimestamp": 1798301882,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.36.44",
+          "publishTimestamp": 1798266593,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.36.43",
+          "publishTimestamp": 1797859594,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.36.42",
+          "publishTimestamp": 1797612560,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.36.41",
+          "publishTimestamp": 1797436083,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.36.40",
+          "publishTimestamp": 1797122291,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.36.39",
+          "publishTimestamp": 1796606869,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.36.38",
+          "publishTimestamp": 1796568018,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.36.37",
+          "publishTimestamp": 1796544260,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.36.36",
+          "publishTimestamp": 1796137340,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.36.35",
+          "publishTimestamp": 1796052852,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.36.33",
+          "publishTimestamp": 1795530322,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.36.31",
+          "publishTimestamp": 1795316591,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.36.30",
+          "publishTimestamp": 1795314809,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.36.29",
+          "publishTimestamp": 1794933853,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.36.28",
+          "publishTimestamp": 1794830768,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.36.27",
+          "publishTimestamp": 1794827462,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.36.26",
+          "publishTimestamp": 1794729226,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.36.25",
+          "publishTimestamp": 1794629647,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.36.24",
+          "publishTimestamp": 1794274898,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.36.23",
+          "publishTimestamp": 1793384644,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.36.22",
+          "publishTimestamp": 1793291430,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.36.21",
+          "publishTimestamp": 1793288132,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.36.20",
+          "publishTimestamp": 1793213735,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.36.19",
+          "publishTimestamp": 1793207738,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
     }
   ]
 }
