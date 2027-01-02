@@ -9,3 +9,4 @@ https://github.com/MokoKing666/dsh-davinci-qing
 dsh-dot-life
 lizi-clean
 @beacon-ai-labs/dsh-explore
+agentschat-mcp
